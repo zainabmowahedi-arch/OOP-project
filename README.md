@@ -10,7 +10,7 @@ All data is saved to a file with object serialization.
 
 ## Team
 - Zainab Mowahedi (222545)
-- [Second member name] ([Student ID])
+- Suraiya Shabnam (230123)
 
 ## How to run
 - JDK 26 and JavaFX 27 SDK
